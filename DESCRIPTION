@@ -17,6 +17,8 @@ Description: Provides "delighters" -- small decorative flourishes with no
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
+URL: https://github.com/DavidBrocker/delightkitr
+BugReports: https://github.com/DavidBrocker/delightkitr/issues
 Depends: R (>= 4.1)
 Imports:
     grDevices,
